@@ -42,6 +42,5 @@ Discover how I can bring your vision to life, creating a web experience that is 
 <h2 align="center">My GitHub Stats</h2>
 
 <div align="center">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=protasymat&count_private=true&show_icons=true&bg_color=06480A&title_color=F1E7D8&icon_color=F1E7D8&text_color=dddddd" alt="Symat's GitHub Stats">
     <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=protasymat&show_icons=true&bg_color=06480A&title_color=F1E7D8&icon_color=F1E7D8&text_color=dddddd&layout=compact&langs_count=6" alt="Symat's Top Languages">
 </div>
